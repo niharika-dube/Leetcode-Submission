@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0463-island-perimeter](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0463-island-perimeter) |
 | [0944-delete-columns-to-make-sorted](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0944-delete-columns-to-make-sorted) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/niharika-dube/Leetcode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Hash Table
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0189-rotate-array) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/niharika-dube/Leetcode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0054-spiral-matrix) |
 | [0463-island-perimeter](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0463-island-perimeter) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/niharika-dube/Leetcode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Quicksort
 |  |
 | ------- |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0944-delete-columns-to-make-sorted](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0944-delete-columns-to-make-sorted) |
 | [1108-defanging-an-ip-address](https://github.com/niharika-dube/Leetcode-Submission/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/niharika-dube/Leetcode-Submission/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/niharika-dube/Leetcode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
