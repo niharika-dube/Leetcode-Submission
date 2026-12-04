@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
 | [0944-delete-columns-to-make-sorted](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0944-delete-columns-to-make-sorted) |
 | [1108-defanging-an-ip-address](https://github.com/niharika-dube/Leetcode-Submission/tree/master/1108-defanging-an-ip-address) |
+| [1446-consecutive-characters](https://github.com/niharika-dube/Leetcode-Submission/tree/master/1446-consecutive-characters) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/niharika-dube/Leetcode-Submission/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/niharika-dube/Leetcode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Longest Increasing Subsequence
