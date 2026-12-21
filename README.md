@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0463-island-perimeter](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0463-island-perimeter) |
 | [0944-delete-columns-to-make-sorted](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0944-delete-columns-to-make-sorted) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0268-missing-number) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/niharika-dube/Leetcode-Submission/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Two Pointers
 |  |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
@@ -54,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0268-missing-number) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/niharika-dube/Leetcode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Divide and Conquer
 |  |
@@ -69,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0268-missing-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0268-missing-number) |
 ## Binary Tree
 |  |
 | ------- |
@@ -177,4 +182,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/niharika-dube/Leetcode-Submission/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
